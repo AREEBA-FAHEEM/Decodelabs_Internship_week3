@@ -30,7 +30,7 @@ Decodelabs_Internship_week3/
 │
 ├── recommandation_system.py
 └── README.md
-```
+
 
 
 
@@ -53,7 +53,7 @@ cd Decodelabs_Internship_week3
 
 If Pandas and NumPy are required, install them using:
 
-```bash
+bash
 pip install pandas numpy
 
 
@@ -120,6 +120,6 @@ Ziauddin University
 
 This project was completed as part of the "DecodeLabs Internship – Week 3".
 
----
+
 
 ⭐ **If you find this project useful, feel free to explore the repository and give it a star!**
